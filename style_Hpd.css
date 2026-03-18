@@ -1,0 +1,107 @@
+@font-face {
+        font-family: 'Kanit';
+        src: url('./Kanit/RGHongkongTester.ttf');
+    }
+ body {
+        font-family: 'kanit';
+    }
+ body{
+        background-image: url('https://cdn.phototourl.com/uploads/2026-03-17-9d862101-6b04-43a0-b8e0-6a0eb1559993.jpg');
+        background-repeat: no-repeat;
+        background-attachment: fixed;
+        background-size: 100% 100%;
+    }
+ .maintext {
+   font-size: 75px;
+   text-align: center;
+    }
+ .text {
+   font-size: 30px;
+   text-align: center;
+   
+ }
+ .text2 {
+   font-size: 25px;
+   text-align: center;
+   margin-top: 100px;
+ }
+ .button-position {
+    text-align: center;
+ }
+ .button1:active {
+    background-image: url('https://cdn.phototourl.com/uploads/2026-03-18-813a6015-3dbf-40f2-8e36-5b2e5c44ce0e.jpg');
+    
+ }       
+.button1 {
+    border: 3px palevioletred solid;
+    width: 200px;
+    height: 200px;
+    margin-top: 75px;
+    background-image: url('https://cdn.phototourl.com/uploads/2026-03-18-02bbd86c-5e4d-427d-b006-53e522fba299.jpg');
+    background-position: center;
+    background-size: 220px;
+    border-radius: 15px;
+}
+.image1 {
+   text-align: center;
+}
+.image11 {
+   width: 200px;
+   height: 200px;
+   border-radius: 15px;
+}
+.buttonsreenPT {
+    border: 3px palevioletred solid;
+    width: 100px;
+    height: 75px;
+    margin-top: 75px;
+    background-size: 220px;
+    border-radius: 15px;
+}
+.buttonsreenNT {
+    border: 3px palevioletred solid;
+    width: 100px;
+    height: 75px;
+    margin-top: 75px;
+    background-size: 220px;
+    border-radius: 15px;
+}
+.button3 {
+   text-align: center;
+   
+ }
+ .buttonsreenPT:active {
+    border: 3px rgb(209, 69, 116) solid;
+    width: 100px;
+    height: 75px;
+    margin-top: 75px;
+    background-size: 220px;
+    border-radius: 15px;
+ }
+ .buttonsreenNT:active {
+    border: 3px rgb(209, 69, 116) solid;
+    width: 100px;
+    height: 75px;
+    margin-top: 75px;
+    background-size: 220px;
+    border-radius: 15px;
+ }
+ .text4 {
+   text-align: center;
+ }
+ .text5 {
+   text-align: center;
+   padding: 40px;
+   margin: 40px;
+   font-size: 25px;
+ }
+ .text6 {
+    font-size: 50px;
+   text-align: center;
+ }
+ .textre {
+   margin-top: 150px;
+   font-size: 15px;
+   text-align: center;
+ }
+ 
